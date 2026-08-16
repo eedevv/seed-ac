@@ -1,0 +1,45 @@
+<!--
+  @SEED_LICENSE_HEADER
+  Copyright (c) 2025 SEED Project. All rights reserved.
+  
+  This software is proprietary and confidential.
+  Unauthorized copying of this file, via any medium is strictly prohibited.
+  Use is subject to license terms and written authorization from SLANTING STUDIOS.
+-->
+
+<!DOCTYPE html>
+<html lang="">
+	<head>
+		<meta charset="utf-8"/>
+		<title>Cinematic UI</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<style>
+			* {
+				margin: 0;
+				padding: 0;
+			}
+
+			.black-bar {
+				user-select: none;
+				display: block;
+				position: absolute;
+				height: 8.7vh;
+				width: 100vw;
+				background-color: black;
+				z-index: 999;
+			}
+
+			#top-black-bar {
+				top: 0;
+			}
+
+			#bottom-black-bar {
+				bottom: 0;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="top-black-bar" class="black-bar"></div>
+		<div id="bottom-black-bar" class="black-bar"></div>
+	</body>
+</html>
