@@ -1,0 +1,38 @@
+<!--
+  @SEED_LICENSE_HEADER
+  Copyright (c) 2025 SEED Project. All rights reserved.
+  
+  This software is proprietary and confidential.
+  Unauthorized copying of this file, via any medium is strictly prohibited.
+  Use is subject to license terms and written authorization from SLANTING STUDIOS.
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    </head>
+
+    <body>
+        <div id="app">
+            <div class="input-box" v-if="inputBox">
+                <div class="header">
+                    <span>{{ inputBox.title }}</span>
+                </div>
+
+                <div class="content">
+                    <input id="inputBox" :type="inputBox.type" :placeholder="inputBox.placeholder" v-model="inputBox.text" @input="parseInput" @keydown="monitorInput">
+                </div>
+
+                <div class="notification animate__animated animate__bounceIn" v-if="notificationText">
+                    <span>{{ notificationText }}</span>
+                </div>
+            </div>
+        </div>
+
+        <script src="../../../../ui/vendor/vue.global.prod.js"></script>
+        <script src="./js/app.js"></script>
+    </body>
+</html>

@@ -1,0 +1,31 @@
+<!--
+  @SEED_LICENSE_HEADER
+  Copyright (c) 2025 SEED Project. All rights reserved.
+  
+  This software is proprietary and confidential.
+  Unauthorized copying of this file, via any medium is strictly prohibited.
+  Use is subject to license terms and written authorization from SLANTING STUDIOS.
+-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+    <div id="app">
+        <div class="progress-bar" v-if="progressBar">
+            <div class="content-container">
+                <div class="content" :style="{ width: progressBar.currentProgress + '%' }"></div>
+            </div>
+
+            <span>{{ progressBar.text }}</span>
+        </div>
+    </div>
+
+    <script src="../../../../ui/vendor/vue.global.prod.js"></script>
+    <script src="./js/app.js"></script>
+    </body>
+</html>

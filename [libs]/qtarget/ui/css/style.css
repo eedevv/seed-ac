@@ -1,0 +1,83 @@
+/*
+ * @SEED_LICENSE_HEADER
+ * Copyright (c) 2025 SEED Project. All rights reserved.
+ * 
+ * This software is proprietary and confidential.
+ * Unauthorized copying of this file, via any medium is strictly prohibited.
+ * Use is subject to license terms and written authorization from SLANTING STUDIOS.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400&display=swap');
+
+.target-wrapper {
+	display: none;
+}
+
+.target-eye {
+	transform: translate(-50%, 0);
+	color: white;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+}
+
+.target-hand {
+	transform: translate(-50%, 0);
+	color: var(--primary);
+	position: absolute;
+	top: 50%;
+	left: 50%;
+}
+
+.target-interaction {
+	list-style: none;
+	font-size: 1.5vh;
+	font-family: 'Ubuntu';
+	color: white;
+	transform: translate(-50%, 0);
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	margin-top: 2.35vh;
+	white-space: nowrap;
+}
+
+.target-label-wrapper {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	margin-left: 3vh;
+	margin-top: -1.35vh;
+}
+
+.target-label {
+	list-style: none;
+	font-size: 1.3vh;
+	font-family: 'Ubuntu';
+	color: white;
+	text-transform: uppercase;
+	user-select: none;
+	white-space: nowrap;
+	line-height: 1.3vh;
+	padding-left: 0.2vh;
+}
+
+.target-icon {
+	color: var(--primary);
+}
+
+.target-item {
+	display: flex;
+	background: linear-gradient(90deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.6) 66%, rgba(0, 0, 0, 0) 100%);
+	border: 0;
+	border-left: 0.2vh solid var(--primary);
+	border-radius: 0.2vh;
+	margin-bottom: 0.2vh;
+	width: 25vh;
+	padding-left: 1vh;
+	height: 2.16vh;
+}
+
+.target-item:hover {
+	background: linear-gradient(90deg, rgba(10, 10, 10, 0.7) 0%, rgba(10, 10, 10, 0.6) 66%, rgba(10, 10, 10, 0) 100%);
+}
